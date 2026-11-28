@@ -34,7 +34,11 @@ import org.springframework.web.bind.annotation.RestController;
  *
  * @author hcadavid
  */
+@RestController
 public class OrdersAPIController {
+    @GetMapping("/orders");
+    
+
 
     
 }
