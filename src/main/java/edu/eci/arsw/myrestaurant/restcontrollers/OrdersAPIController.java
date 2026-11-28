@@ -36,8 +36,15 @@ import org.springframework.web.bind.annotation.RestController;
  */
 @RestController
 public class OrdersAPIController {
+    private final Order totalOrder;
+    OrdersAPIController(Order totalOrder){
+        this.totalOrder = totalOrder;
+    }
     @GetMapping("/orders");
-    
+       
+    return totalOrder.toString;
+
+
 
 
     
